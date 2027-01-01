@@ -22,7 +22,7 @@ Java 코딩테스트 30일 과정 학습 기록 (하루 2시간)
 |---|---|---|---|
 | 1 | 시간복잡도, 배열 순회 | - | ✅ |
 | 2 | 2차원 배열, 구현 | Day 1 | ✅ |
-| 3 | 문자열, StringBuilder | Day 2 | ⬜ |
+| 3 | 문자열, StringBuilder | Day 2 | ✅ |
 | 4 | 누적합 | Day 3, Day 1 | ⬜ |
 | 5 | HashMap | Day 4, Day 2 | ⬜ |
 | 6 | HashSet, 누적합+해시 | Day 5, Day 3 | ⬜ |
